@@ -1,0 +1,2 @@
+# Discrod-Reward
+Plugin Minecraft
